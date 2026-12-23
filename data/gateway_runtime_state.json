@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2026-12-23T16:02:46.973Z",
+  "twoLaneStats": {
+    "lane1Total": 1,
+    "lane1Settled": 0,
+    "lane1PendingAccrual": 1,
+    "lane2OriginBeacon": 886
+  },
+  "sessionAttempts": {},
+  "sessionTolls": {},
+  "sessionDepletion": {
+    "159.65.10.22": 1,
+    "169.254.169.126": 885
+  }
+}

@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@theme {
+  /* Axiom Logo Signature Electric Azure-Cobalt Blue Palette */
+  --color-blue-50: #ecfeff;
+  --color-blue-100: #cffafe;
+  --color-blue-200: #a5f3fc;
+  --color-blue-300: #5ce1ff;
+  --color-blue-400: #00c8ff;
+  --color-blue-500: #0099ff;
+  --color-blue-600: #0073e6;
+  --color-blue-700: #0055b3;
+  --color-blue-800: #003d82;
+  --color-blue-900: #032859;
+  --color-blue-950: #021229;
+
+  /* Sky & Cyan -> Axiom Luminous Circuit Blue */
+  --color-sky-300: #67e8f9;
+  --color-sky-400: #00c8ff;
+  --color-sky-500: #0099ff;
+  --color-sky-600: #0073e6;
+  --color-sky-900: #032859;
+  --color-sky-950: #021229;
+
+  --color-cyan-300: #67e8f9;
+  --color-cyan-400: #00c8ff;
+  --color-cyan-500: #0099ff;
+  --color-cyan-600: #0073e6;
+  --color-cyan-900: #032859;
+  --color-cyan-950: #021229;
+
+  /* Emerald -> Axiom Electric Circuit Blue */
+  --color-emerald-50: #ecfeff;
+  --color-emerald-100: #cffafe;
+  --color-emerald-200: #a5f3fc;
+  --color-emerald-300: #5ce1ff;
+  --color-emerald-400: #00c8ff;
+  --color-emerald-500: #0099ff;
+  --color-emerald-600: #0073e6;
+  --color-emerald-700: #0055b3;
+  --color-emerald-800: #003d82;
+  --color-emerald-900: #032859;
+  --color-emerald-950: #021229;
+
+  /* Green -> Axiom Cobalt Blue */
+  --color-green-300: #5ce1ff;
+  --color-green-400: #00c8ff;
+  --color-green-500: #0099ff;
+  --color-green-600: #0073e6;
+  --color-green-700: #0055b3;
+  --color-green-800: #003d82;
+  --color-green-900: #032859;
+  --color-green-950: #021229;
+
+  /* Amber -> Axiom Brushed Titanium Silver & Platinum */
+  --color-amber-50: #f8fafc;
+  --color-amber-100: #f1f5f9;
+  --color-amber-200: #e2e8f0;
+  --color-amber-300: #cbd5e1;
+  --color-amber-400: #94a3b8;
+  --color-amber-500: #64748b;
+  --color-amber-600: #475569;
+  --color-amber-700: #334155;
+  --color-amber-800: #1e293b;
+  --color-amber-900: #0f172a;
+  --color-amber-950: #050912;
+
+  /* Yellow -> Bright Chrome Silver */
+  --color-yellow-200: #f1f5f9;
+  --color-yellow-300: #e2e8f0;
+  --color-yellow-400: #cbd5e1;
+  --color-yellow-500: #94a3b8;
+  --color-yellow-600: #64748b;
+  --color-yellow-700: #475569;
+  --color-yellow-800: #1e293b;
+  --color-yellow-900: #0f172a;
+  --color-yellow-950: #05080f;
+
+  /* Red / Rose -> Deep Axiom Ice Blue & Steel Silver-Blue */
+  --color-red-200: #cffafe;
+  --color-red-300: #5ce1ff;
+  --color-red-400: #00c8ff;
+  --color-red-500: #0099ff;
+  --color-red-600: #0073e6;
+  --color-red-700: #0055b3;
+  --color-red-800: #003d82;
+  --color-red-900: #032859;
+  --color-red-950: #021229;
+
+  --color-rose-200: #e2e8f0;
+  --color-rose-300: #cbd5e1;
+  --color-rose-400: #5ce1ff;
+  --color-rose-500: #0099ff;
+  --color-rose-600: #0073e6;
+  --color-rose-700: #0055b3;
+  --color-rose-800: #003d82;
+  --color-rose-900: #032859;
+  --color-rose-950: #021229;
+
+  /* Purple / Fuchsia -> Axiom Sapphire & Silver-Blue */
+  --color-purple-200: #cffafe;
+  --color-purple-300: #5ce1ff;
+  --color-purple-400: #00c8ff;
+  --color-purple-500: #0099ff;
+  --color-purple-600: #0073e6;
+  --color-purple-700: #0055b3;
+  --color-purple-800: #003d82;
+  --color-purple-900: #032859;
+  --color-purple-950: #021229;
+
+  --color-fuchsia-200: #e2e8f0;
+  --color-fuchsia-300: #cbd5e1;
+  --color-fuchsia-400: #00c8ff;
+  --color-fuchsia-500: #0099ff;
+  --color-fuchsia-600: #0073e6;
+  --color-fuchsia-700: #0055b3;
+  --color-fuchsia-800: #003d82;
+  --color-fuchsia-900: #032859;
+  --color-fuchsia-950: #021229;
+}
+
+:root {
+  color-scheme: dark;
+  --axiom-black: #02050b;
+  --axiom-obsidian: #050b16;
+  --axiom-blue: #00c8ff;
+  --axiom-royal: #0073e6;
+  --axiom-silver: #cbd5e1;
+  --axiom-chrome: #e2e8f0;
+}
+
+body {
+  background-color: #02050b;
+  color: #e2e8f0;
+}
+
+/* Custom subtle metallic scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #02050b;
+}
+::-webkit-scrollbar-thumb {
+  background: #0055b3;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00c8ff;
+}

@@ -1,0 +1,21 @@
+{
+  "jailCells": [
+    {
+      "cellId": "CELL-4969D2E1",
+      "ip": "159.65.10.22",
+      "userAgent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+      "asn": "AS14061",
+      "hitCount": 1,
+      "bailRequiredSt": 45,
+      "status": "CONTAINED_M2M_402",
+      "classificationFlag": "SPOOFED_INDEXER_IMPERSONATOR",
+      "billingProfile": "1892-3295-4972",
+      "isni": "0000 0005 2901 4366",
+      "containedAt": "2026-12-16T04:55:44.866Z",
+      "lastSeenAt": "2026-12-16T04:55:44.866Z"
+    }
+  ],
+  "sweeps": [],
+  "v1Dispatches": [],
+  "lndSettlements": []
+}

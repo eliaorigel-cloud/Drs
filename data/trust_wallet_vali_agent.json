@@ -1,0 +1,25 @@
+{
+  "agentName": "Vali",
+  "tier": "Free",
+  "agentId": "5bdf6058-b76a-4d89-b2d9-ff7405770aa0",
+  "portal": "portal.trustwallet.com",
+  "purpose": "Connects with blockchain and crypto to view balance",
+  "createdDate": "Nov 27, 2026",
+  "screenshotUrl": "/assets/aistudio/Screenshot_20261203_103948_Chrome_c9f4c5a4.jpg",
+  "linkedTrustWalletHandle": "FederalNational",
+  "linkedTrustWalletUrl": "https://link.trustwallet.com/u/FederalNational",
+  "credentials": [
+    {
+      "keyMask": "cfab8897...361e",
+      "status": "active",
+      "createdLabel": "Created 5d ago"
+    },
+    {
+      "keyMask": "3a1ed1e6...0909",
+      "status": "revoked",
+      "createdLabel": "Created 41m ago",
+      "revokedLabel": "Revoked 41m ago"
+    }
+  ],
+  "updatedAt": "2026-12-04T03:31:42.432Z"
+}

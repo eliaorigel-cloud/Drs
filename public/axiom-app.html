@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Realm Sciences (DRS) — Asset Catalog & Bookkeeping Ledger</title>
+  <style>
+    :root {
+      --bg: #020617;
+      --panel: #0f172a;
+      --border: #1e293b;
+      --accent: #06b6d4;
+      --emerald: #10b981;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      line-height: 1.5;
+      padding: 1.5rem;
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    header {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .title-group h1 {
+      font-size: 1.15rem;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .title-group p {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.25rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--emerald);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+    }
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.5rem;
+      background: var(--panel);
+      padding: 0.5rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .tab-btn {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid transparent;
+      padding: 0.65rem 1rem;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab-btn.active {
+      background: rgba(6, 182, 212, 0.15);
+      color: var(--accent);
+      border-color: rgba(6, 182, 212, 0.5);
+    }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: none;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .panel.active {
+      display: flex;
+    }
+    .panel h2 {
+      font-size: 0.95rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: #090d16;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+    }
+    .card .label {
+      font-size: 0.7rem;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    .card .value {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 0.25rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.8rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.65rem;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      color: var(--muted);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+    }
+    input, select {
+      background: #090d16;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.5rem 0.75rem;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      width: 100%;
+    }
+    .btn {
+      background: var(--accent);
+      color: #020617;
+      border: none;
+      padding: 0.6rem 1rem;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .arena-canvas-wrap {
+      background: #050811;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+    }
+    canvas {
+      background: #020617;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+      max-width: 100%;
+      cursor: crosshair;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title-group">
+        <h1>Digital Realm Sciences (DRS) // Asset &amp; Billing Reference</h1>
+        <p>YourBestLife LLC (DBA YBL250) &bull; Elia Martinez (ISNI 0000 0005 2901 4366)</p>
+      </div>
+      <span class="badge">Payments Profile ID: 1892-3295-4972</span>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab-btn active" onclick="switchTab('billing', this)">01. Billing Profile</button>
+      <button class="tab-btn" onclick="switchTab('ledger', this)">02. Local Bookkeeping Ledger</button>
+      <button class="tab-btn" onclick="switchTab('arena', this)">03. Interactive Defense Mini-Game</button>
+    </nav>
+
+    <!-- TAB 1: VERIFIED BILLING PROFILE REFERENCE -->
+    <section id="tab-billing" class="panel active">
+      <h2>Google Payments Center — Profile Reference (1892-3295-4972)</h2>
+      <div class="grid-2">
+        <div class="card">
+          <div class="label">Payments Profile ID</div>
+          <div class="value">1892-3295-4972</div>
+        </div>
+        <div class="card">
+          <div class="label">Account Type &amp; Status</div>
+          <div class="value">Individual &bull; SSN on file</div>
+        </div>
+        <div class="card">
+          <div class="label">Verified Name</div>
+          <div class="value">Elia Martinez (Verified on Jan 17, 2025)</div>
+        </div>
+        <div class="card">
+          <div class="label">Primary Contact Email</div>
+          <div class="value">eliaorigel@gmail.com</div>
+        </div>
+        <div class="card">
+          <div class="label">Registered Address</div>
+          <div class="value">2050 East Adams, Show Low, AZ 85901, United States</div>
+        </div>
+        <div class="card">
+          <div class="label">Document Language</div>
+          <div class="value">English (United States)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: LOCAL BOOKKEEPING LEDGER -->
+    <section id="tab-ledger" class="panel">
+      <h2>Local Bookkeeping &amp; Transaction Log</h2>
+      <div class="grid-2">
+        <div>
+          <label style="font-size:0.75rem;color:var(--muted);">Description / Memo</label>
+          <input id="entryDesc" type="text" placeholder="e.g., Catalog Licensing / Asset Entry" />
+        </div>
+        <div>
+          <label style="font-size:0.75rem;color:var(--muted);">Amount (USD)</label>
+          <input id="entryAmount" type="number" step="0.01" placeholder="0.00" />
+        </div>
+      </div>
+      <div>
+        <button class="btn" onclick="addLedgerEntry()">+ Add Bookkeeping Entry</button>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Profile ID</th>
+            <th>Description</th>
+            <th>Amount (USD)</th>
+          </tr>
+        </thead>
+        <tbody id="ledgerBody"></tbody>
+      </table>
+    </section>
+
+    <!-- TAB 3: INTERACTIVE MINI-GAME -->
+    <section id="tab-arena" class="panel">
+      <h2>Astrolabe Cyber Defense Mini-Game (Click Nodes to Score)</h2>
+      <div class="arena-canvas-wrap">
+        <p style="font-size:0.8rem;color:var(--muted);margin-bottom:0.75rem;">
+          Score: <strong id="gameScore" style="color:var(--emerald);">0</strong> pts
+        </p>
+        <canvas id="arenaCanvas" width="600" height="300"></canvas>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('tab-' + tabId).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    const entries = [
+      {
+        date: new Date().toLocaleDateString(),
+        profileId: '1892-3295-4972',
+        desc: 'Initial Profile Verification Record (Elia Martinez)',
+        amount: 0.00
+      }
+    ];
+
+    function renderLedger() {
+      const tbody = document.getElementById('ledgerBody');
+      tbody.innerHTML = entries.map(e => `
+        <tr>
+          <td>${e.date}</td>
+          <td>${e.profileId}</td>
+          <td>${e.desc}</td>
+          <td style="color:var(--emerald);font-weight:700;">$${e.amount.toFixed(2)}</td>
+        </tr>
+      `).join('');
+    }
+
+    function addLedgerEntry() {
+      const descInput = document.getElementById('entryDesc');
+      const amtInput = document.getElementById('entryAmount');
+      const amount = parseFloat(amtInput.value);
+      if (!descInput.value.trim() || isNaN(amount)) return;
+      entries.unshift({
+        date: new Date().toLocaleDateString(),
+        profileId: '1892-3295-4972',
+        desc: descInput.value.trim(),
+        amount: amount
+      });
+      descInput.value = '';
+      amtInput.value = '';
+      renderLedger();
+    }
+
+    renderLedger();
+
+    // Simple Interactive Radar Canvas Mini-Game
+    const canvas = document.getElementById('arenaCanvas');
+    const ctx = canvas.getContext('2d');
+    let score = 0;
+    const targets = [
+      { x: 140, y: 120, r: 16, dx: 1.5, dy: 1.1 },
+      { x: 350, y: 200, r: 16, dx: -1.3, dy: 1.4 },
+      { x: 480, y: 90, r: 16, dx: 1.2, dy: -1.5 }
+    ];
+
+    canvas.addEventListener('click', (e) => {
+      const rect = canvas.getBoundingClientRect();
+      const scaleX = canvas.width / rect.width;
+      const scaleY = canvas.height / rect.height;
+      const cx = (e.clientX - rect.left) * scaleX;
+      const cy = (e.clientY - rect.top) * scaleY;
+
+      targets.forEach(t => {
+        const dist = Math.hypot(cx - t.x, cy - t.y);
+        if (dist <= t.r + 8) {
+          score += 10;
+          document.getElementById('gameScore').textContent = score;
+          t.x = Math.random() * (canvas.width - 60) + 30;
+          t.y = Math.random() * (canvas.height - 60) + 30;
+        }
+      });
+    });
+
+    function drawArena() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.strokeStyle = 'rgba(6, 182, 212, 0.2)';
+      ctx.beginPath();
+      ctx.arc(canvas.width / 2, canvas.height / 2, 70, 0, Math.PI * 2);
+      ctx.arc(canvas.width / 2, canvas.height / 2, 130, 0, Math.PI * 2);
+      ctx.stroke();
+
+      targets.forEach(t => {
+        t.x += t.dx;
+        t.y += t.dy;
+        if (t.x < 20 || t.x > canvas.width - 20) t.dx *= -1;
+        if (t.y < 20 || t.y > canvas.height - 20) t.dy *= -1;
+
+        ctx.fillStyle = '#06b6d4';
+        ctx.beginPath();
+        ctx.arc(t.x, t.y, t.r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+
+      requestAnimationFrame(drawArena);
+    }
+    drawArena();
+  </script>
+</body>
+</html>

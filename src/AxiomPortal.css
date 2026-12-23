@@ -1,0 +1,421 @@
+/* Fullscreen Video Background Canvas */
+.portal-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-color: #030712;
+  color: #00f0ff;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  overflow: hidden;
+}
+
+.video-viewport {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.bg-portal-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.5s ease;
+}
+
+.video-scanline-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, rgba(3, 7, 18, 0.3) 0%, rgba(3, 7, 18, 0.85) 100%);
+  pointer-events: none;
+}
+
+/* Floating Top HUD */
+.hud-header {
+  position: absolute;
+  top: 16px;
+  left: 20px;
+  right: 20px;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.grid-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(3, 7, 18, 0.85);
+  border: 1px solid rgba(0, 240, 255, 0.4);
+  padding: 6px 14px;
+  border-radius: 6px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.15);
+}
+
+.pulse-indicator {
+  width: 8px;
+  height: 8px;
+  background-color: #00f0ff;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #00f0ff;
+  animation: pulse-dot 1.8s infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(1.3); }
+}
+
+.hud-text {
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+  color: #00f0ff;
+}
+
+.token-ticker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(3, 7, 18, 0.88);
+  border: 1px solid rgba(0, 240, 255, 0.4);
+  padding: 6px 16px;
+  border-radius: 6px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.2);
+}
+
+.usd-val {
+  font-size: 0.85rem;
+  font-weight: 900;
+  color: #ffffff;
+}
+
+.st-badge {
+  color: #38bdf8;
+  font-weight: 900;
+  font-size: 0.8rem;
+  padding: 2px 6px;
+  background: rgba(0, 240, 255, 0.12);
+  border: 1px solid rgba(0, 240, 255, 0.3);
+  border-radius: 4px;
+}
+
+/* Center HUD Title for Home */
+.hud-center-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.hud-center-title h1 {
+  font-size: clamp(1.5rem, 4vw, 2.75rem);
+  font-weight: 900;
+  letter-spacing: 0.2em;
+  color: #ffffff;
+  text-shadow: 0 0 25px rgba(0, 240, 255, 0.8), 0 0 50px rgba(0, 240, 255, 0.4);
+  margin: 0;
+}
+
+.hud-center-title p {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  color: #00f0ff;
+  margin: 0;
+  text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+}
+
+.quick-stats-row {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.quick-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(3, 7, 18, 0.85);
+  border: 1px solid rgba(0, 240, 255, 0.35);
+  padding: 8px 18px;
+  border-radius: 6px;
+  backdrop-filter: blur(8px);
+}
+
+.quick-stat .label {
+  font-size: 0.65rem;
+  color: #94a3b8;
+  letter-spacing: 0.1em;
+}
+
+.quick-stat .val {
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: #00f0ff;
+  letter-spacing: 0.05em;
+}
+
+/* Floating Active Panel Overlay */
+.active-overlay-wrapper {
+  position: absolute;
+  bottom: 95px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 92%;
+  max-width: 580px;
+  z-index: 15;
+  animation: slideUpOverlay 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideUpOverlay {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 15px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.panel-card {
+  background: rgba(3, 7, 18, 0.92);
+  border: 1px solid #00f0ff;
+  box-shadow: 0 0 30px rgba(0, 240, 255, 0.25), 0 10px 40px rgba(0, 0, 0, 0.8);
+  border-radius: 10px;
+  padding: 18px 22px;
+  backdrop-filter: blur(16px);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(0, 240, 255, 0.25);
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+
+.panel-header h2 {
+  font-size: 0.95rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  color: #ffffff;
+  margin: 0;
+}
+
+.rate-tag, .live-tag {
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.rate-tag {
+  background: rgba(0, 240, 255, 0.15);
+  border: 1px solid rgba(0, 240, 255, 0.4);
+  color: #00f0ff;
+}
+
+.live-tag {
+  background: rgba(56, 189, 248, 0.18);
+  border: 1px solid rgba(56, 189, 248, 0.55);
+  color: #e0f2fe;
+}
+
+/* Domain Perimeters Grid */
+.domain-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.domain-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: rgba(7, 19, 36, 0.7);
+  border: 1px solid rgba(0, 240, 255, 0.2);
+  border-radius: 6px;
+  font-size: 0.75rem;
+}
+
+.domain-item.active {
+  border-color: rgba(0, 240, 255, 0.45);
+}
+
+.dom-name {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.dom-status {
+  color: #00f0ff;
+  font-weight: 900;
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+}
+
+/* Radar Feed */
+.radar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.radar-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 9px 12px;
+  border-radius: 6px;
+  background: rgba(7, 19, 36, 0.7);
+  font-size: 0.75rem;
+}
+
+.radar-row.warning {
+  border-left: 3px solid #38bdf8;
+}
+
+.radar-row.critical {
+  border-left: 3px solid #60a5fa;
+}
+
+.radar-row .tag {
+  color: #00f0ff;
+  font-weight: 900;
+  font-size: 0.7rem;
+}
+
+.radar-row .desc {
+  color: #cbd5e1;
+}
+
+/* Vault Matrix */
+.vault-matrix {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.vault-box {
+  background: rgba(7, 19, 36, 0.75);
+  border: 1px solid rgba(0, 240, 255, 0.3);
+  padding: 12px 14px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.v-label {
+  font-size: 0.65rem;
+  color: #94a3b8;
+  letter-spacing: 0.08em;
+}
+
+.v-num {
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: #00f0ff;
+}
+
+/* Settings Options */
+.settings-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.opt-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: rgba(7, 19, 36, 0.7);
+  border: 1px solid rgba(0, 240, 255, 0.2);
+  border-radius: 6px;
+  font-size: 0.75rem;
+  color: #e2e8f0;
+}
+
+.toggle-on {
+  color: #00f0ff;
+  font-weight: 900;
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  padding: 2px 6px;
+  background: rgba(0, 240, 255, 0.15);
+  border-radius: 3px;
+}
+
+/* Floating Bottom Navigation Dock */
+.bottom-dock {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  display: flex;
+  gap: 10px;
+  background: rgba(3, 7, 18, 0.95);
+  border: 1px solid rgba(0, 240, 255, 0.45);
+  padding: 6px 14px;
+  border-radius: 40px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.85), 0 0 20px rgba(0, 240, 255, 0.2);
+  backdrop-filter: blur(16px);
+}
+
+.dock-tab {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  border-radius: 20px;
+}
+
+.dock-tab:hover {
+  color: #ffffff;
+  background: rgba(0, 240, 255, 0.1);
+}
+
+.dock-tab.active {
+  color: #00f0ff;
+  background: rgba(0, 240, 255, 0.18);
+  transform: translateY(-2px);
+  text-shadow: 0 0 10px #00f0ff;
+  border: 1px solid rgba(0, 240, 255, 0.5);
+}
+
+.dock-tab .icon {
+  font-size: 1.15rem;
+}
+
+.dock-tab .label {
+  font-size: 0.65rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  margin-top: 2px;
+}

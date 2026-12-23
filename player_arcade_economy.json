@@ -1,0 +1,15 @@
+{
+  "playerSvuBalance": 98720.9,
+  "playerScore": 987209,
+  "playerStMined": 98516,
+  "highestWave": 1,
+  "totalBotsChomped": 1020,
+  "totalTokensMinted": 1156,
+  "activeDomainSlots": 1,
+  "unlockedPowerups": [],
+  "activeBoosters": {
+    "quantumZoom": false,
+    "computeTurbo": false,
+    "ja4TrapNet": false
+  }
+}

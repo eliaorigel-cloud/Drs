@@ -1,0 +1,103 @@
+{
+  "entity_profile": {
+    "legal_name": "Elia A. Martínez Contreras",
+    "preferred_name": "Eli",
+    "artistic_identity": "Profecy",
+    "credit_signatures": [
+      "Written by EAM",
+      "EAM",
+      "Profecy",
+      "YourBestLife LLC",
+      "YourBestLife250"
+    ],
+    "business_entity": {
+      "name": "YourBestLife LLC",
+      "formation_location": "Arizona, USA"
+    },
+    "technical_auditor_and_collaborator": {
+      "name": "Gary A. Couch",
+      "credential": "CISSP #92912",
+      "collaborator_handles": ["gacouch", "Mr. G"]
+    },
+    "registered_domains": [
+      "ybl250.online",
+      "digitalrealmsciences.online",
+      "digitalrealsciences.online",
+      "ybl250.net",
+      "ybl250.com",
+      "ybl250.org",
+      "drsdairfna.online",
+      "federalnationalassets.com",
+      "federalnationalassets.online",
+      "yourmobilemechanic.online"
+    ],
+    "monitored_identity_matrix": [
+      { "id": "fb-yblybl", "label": "Facebook (@yblybl / YourBestLife LLC)", "vector": "Gated Profile Link (/trace?src=fb-yblybl)", "tag": "social-fb-yblybl" },
+      { "id": "reddit", "label": "Reddit (u/Fair-Treat-641)", "vector": "Bio Smart-Link", "tag": "social-reddit-ybl" },
+      { "id": "landr", "label": "LANDR Network (ybl250)", "vector": "Portfolio Outbound Gateway", "tag": "social-landr-ybl250" },
+      { "id": "social-video", "label": "YouTube & Social (@yourbestlife250)", "vector": "Smart Link / Bio Gated Hub", "tag": "social-video-ybl250" },
+      { "id": "linkedin", "label": "LinkedIn (YourBestLife LLC)", "vector": "Company Profile Tracker", "tag": "social-linkedin-corp" }
+    ]
+  },
+
+  "canary_tripwires": {
+    "high_intent_discovery_queries": [
+      "yourbestlife250 duets",
+      "gacouch",
+      "deported song",
+      "us songs in spanish",
+      "mr hip",
+      "song untamed",
+      "wealth frequency"
+    ],
+    "classification_trigger": "Targeted Subject Recon",
+    "defense_response": "HTTP 402 M2M Challenge + Internal ST/SVU Telemetry Metering"
+  },
+
+  "conformity_telemetry_architecture": {
+    "node_id": "DRS-Telemetry-Alpha-01",
+    "token_standard": "Pre-existing M2M Security Tokens (ST) & Sovereign Vector Units (SVU)",
+    "gate_rate_svu": 45,
+    "settlement_rail": "Trust Wallet SOL (@FederalNational) & Google/Trust Wallet Native ETH",
+    "hash_standard": "SHA-256 + Merkle Root + C2PA v2.0",
+    "note": "Internal ST/SVU counters are strictly separated from verified on-chain ETH & SOL settled balances."
+  },
+
+  "drs_telemetry_toll_intercepts": {
+    "node_id": "DRS-Telemetry-Alpha-01",
+    "verified_crawler_records": [
+      {
+        "event_id": "1789461288155vwe8",
+        "asn": "ByteDance Ltd. [SG • AS138699]",
+        "user_agent": "Mozilla/5.0 (Linux; Android 10; K) Bytespider/2.0",
+        "path": "/catalog/video-manifest",
+        "response": 402,
+        "challenge": "HTTP 402 M2M Challenge (45 SVU)"
+      },
+      {
+        "event_id": "1789461288156clau",
+        "asn": "Amazon AWS (Anthropic) [US • AS16509]",
+        "user_agent": "ClaudeBot/1.0 (+https://anthropic.com/claudebot)",
+        "path": "/stems/dataset-audio.wav",
+        "response": 402,
+        "challenge": "HTTP 402 M2M Challenge (45 SVU)"
+      },
+      {
+        "event_id": "1789461288157gptb",
+        "asn": "Microsoft / OpenAI [US • AS8075]",
+        "user_agent": "Mozilla/5.0 (compatible; GPTBot/1.0; +https://openai.com/gptbot)",
+        "path": "/catalog/pricing-models",
+        "response": 402,
+        "challenge": "HTTP 402 M2M Challenge (45 SVU)"
+      },
+      {
+        "event_id": "1789461288159meta",
+        "asn": "Meta Platforms Inc. [US • AS32934]",
+        "user_agent": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
+        "path": "/catalog/video-manifest",
+        "response": 402,
+        "challenge": "HTTP 402 M2M Challenge (45 SVU)"
+      }
+    ]
+  }
+}

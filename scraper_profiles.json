@@ -1,0 +1,2841 @@
+[
+  {
+    "id": "bytedance-spider",
+    "name": "ByteDance Spider v4.2 (TikTok Media Harvester)",
+    "corporateOwner": "ByteDance Ltd. / TikTok Pte.",
+    "primaryAsn": "AS138699",
+    "knownSubnets": [
+      "110.242.0.0/16",
+      "111.225.0.0/16",
+      "130.41.0.0/16"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d1516h2_8da67007ff03_bytedance001",
+      "t13d1516h2_8da67007ff03_0123456789ab"
+    ],
+    "tokenId": "TOKEN-BOT-BYTEDANCE-7F9A",
+    "status": "ACTIVE_MINING_DRAIN",
+    "totalHits": 1036,
+    "totalPayloadBytesIngested": 434452400,
+    "totalSvuMined": 124945.79999999794,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2025-01-14T03:12:00.000Z",
+    "lastSeen": "2026-12-19T18:19:10.895Z",
+    "targetedAssets": {
+      "audioStemsPct": 62,
+      "thesisGeometryPct": 18,
+      "evidenceDossierPct": 8,
+      "telemetryPct": 7,
+      "credentialsPct": 5
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "130.41.48.91",
+        "asn": "AS138699 ByteDance Ltd.",
+        "country": "US",
+        "city": "Perimeter Edge",
+        "user_agent": "Bytespider/2.1 (Headless Chromium)",
+        "ja4": "[JA4_VAULT_ISOLATED]",
+        "client_type": "Bot Hunter Vector Capture"
+      },
+      "what": {
+        "domain": "federalnationalassets.com",
+        "path": "/m2m/eth-hop/0x297d..188a?burst=24328",
+        "method": "GET",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "Singapore",
+        "city": "Singapore",
+        "facility": "Equinix SG1 Datacenter (Ayer Rajah Crescent)",
+        "coordinates": [
+          1.2966,
+          103.7865
+        ],
+        "bgpAsnPath": "AS138699 -> AS6453 (Tata) -> Edge Ingress"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0x297d..188a?burst=24328)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "federalnationalassets.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0x297d..188a?burst=24328)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "ByteDance entity actively served in Dossier YBL-FED-2025-04 for unlicensed audio training ingestion."
+  },
+  {
+    "id": "aws-recon-ashburn",
+    "name": "Amazon AWS Recon Node (Cluster us-east-1)",
+    "corporateOwner": "Amazon.com, Inc. / AWS Infrastructure",
+    "primaryAsn": "AS16509",
+    "knownSubnets": [
+      "198.51.100.0/24",
+      "3.80.0.0/12",
+      "52.90.0.0/15",
+      "54.210.0.0/15"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d1516h2_8da67007ff03_0123456789ab"
+    ],
+    "tokenId": "TOKEN-BOT-AWS-RECON-3D2C",
+    "status": "ACTIVE_MINING_DRAIN",
+    "totalHits": 64,
+    "totalPayloadBytesIngested": 20068400,
+    "totalSvuMined": 5794.600000000009,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2025-02-01T11:45:00.000Z",
+    "lastSeen": "2026-12-20T17:07:41.674Z",
+    "targetedAssets": {
+      "audioStemsPct": 15,
+      "thesisGeometryPct": 25,
+      "evidenceDossierPct": 10,
+      "telemetryPct": 40,
+      "credentialsPct": 10
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "198.51.100.24",
+        "asn": "SOL-SLOT-483878815 SOL Multi-Hop Bot (spltoken)",
+        "country": "M2M",
+        "city": "SOL Priority 1.908605 SOL peak",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=5083458; priority=1.908605 SOL peak)",
+        "ja4": "t13d_sol_516f0191b760",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "digitalrealmsciences.online",
+        "path": "/m2m/sol-hop/Tokenk..Q5DA?burst=5083458",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "United States",
+        "city": "Ashburn, VA",
+        "facility": "AWS US-East-1 Mega Datacenter Campus (Loudoun County)",
+        "coordinates": [
+          39.0438,
+          -77.4874
+        ],
+        "bgpAsnPath": "AS16509 (Amazon BGP Core) -> Edge Node"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/Tokenk..Q5DA?burst=5083458)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "digitalrealmsciences.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/Tokenk..Q5DA?burst=5083458)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Intercepted in Event intcpt_8f92a10b; subject to 2x Enterprise ASN Surcharge and JA4 spoofing tariff."
+  },
+  {
+    "id": "openai-gptbot",
+    "name": "OpenAI GPTBot / CC-Index Harvester",
+    "corporateOwner": "Microsoft Corp. / OpenAI OpCo LLC",
+    "primaryAsn": "AS8075",
+    "knownSubnets": [
+      "20.15.0.0/16",
+      "40.76.0.0/14",
+      "51.140.0.0/16"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d1516h2_8da67007ff03_openai001"
+    ],
+    "tokenId": "TOKEN-BOT-GPTBOT-1A4B",
+    "status": "ACTIVE_MINING_DRAIN",
+    "totalHits": 6,
+    "totalPayloadBytesIngested": 9902400,
+    "totalSvuMined": 1042.6,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2025-01-20T08:14:00.000Z",
+    "lastSeen": "2026-12-20T17:09:02.396Z",
+    "targetedAssets": {
+      "audioStemsPct": 10,
+      "thesisGeometryPct": 65,
+      "evidenceDossierPct": 15,
+      "telemetryPct": 5,
+      "credentialsPct": 5
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "20.15.240.11",
+        "asn": "AS8075 Microsoft Corporation",
+        "country": "US",
+        "city": "Edge Ingress",
+        "user_agent": "GPTBot/1.2",
+        "ja4": "t13d1516h2_8da67007ff03_0123456789ab",
+        "client_type": "Automated Headless / Datacenter Node"
+      },
+      "what": {
+        "domain": "localhost",
+        "path": "/assets/aistudio/3D_logo_for_Axiom_Cyber_20261026232952_7dfd36b1.jpg",
+        "method": "GET",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 200
+      },
+      "whereFrom": {
+        "country": "United States",
+        "city": "Quincy, WA",
+        "facility": "Microsoft Azure Columbia Data Center Campus",
+        "coordinates": [
+          47.2343,
+          -119.8526
+        ],
+        "bgpAsnPath": "AS8075 -> AS1299 (Arelion) -> Edge Transit"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/assets/aistudio/3D_logo_for_Axiom_Cyber_20261026232952_7dfd36b1.jpg)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "localhost"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/assets/aistudio/3D_logo_for_Axiom_Cyber_20261026232952_7dfd36b1.jpg)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Harvested content triggers mathematical overlap against TOKEN-DCS-GENESIS-17P."
+  },
+  {
+    "id": "meta-externalagent",
+    "name": "Meta-ExternalAgent / WebIndexer",
+    "corporateOwner": "Meta Platforms, Inc. (Facebook / Instagram)",
+    "primaryAsn": "AS32934",
+    "knownSubnets": [
+      "31.13.0.0/16",
+      "157.240.0.0/16",
+      "129.134.0.0/16"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d1516h2_8da67007ff03_meta001"
+    ],
+    "tokenId": "TOKEN-BOT-META-5C6D",
+    "status": "ACTIVE_MINING_DRAIN",
+    "totalHits": 3,
+    "totalPayloadBytesIngested": 7350000,
+    "totalSvuMined": 610.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2025-01-18T19:00:00.000Z",
+    "lastSeen": "2026-12-06T07:12:51.890Z",
+    "targetedAssets": {
+      "audioStemsPct": 55,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 10,
+      "telemetryPct": 10,
+      "credentialsPct": 5
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "69.171.250.22",
+        "asn": "AS32934 Meta Platforms, Inc.",
+        "country": "US",
+        "city": "Perimeter Edge",
+        "user_agent": "Meta-ExternalAgent/1.1 (FacebookBot)",
+        "ja4": "t13d2309h2_7104f821",
+        "client_type": "Bot Hunter Vector Capture"
+      },
+      "what": {
+        "domain": "ybl250.online",
+        "path": "/stems/master/ybl-session-01.wav",
+        "method": "GET",
+        "intent": "AI_PRETRAINING_EXTRACTION",
+        "asset": "AUDIO_MASTER_STEMS",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "United States",
+        "city": "Prineville, OR",
+        "facility": "Meta Prineville Custom Hyperscale Center",
+        "coordinates": [
+          44.2999,
+          -120.8345
+        ],
+        "bgpAsnPath": "AS32934 Direct Peering"
+      },
+      "whereGoing": {
+        "destinationVault": "AUDIO_MASTER_STEMS Security Vault (/stems/master/ybl-session-01.wav)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "ybl250.online"
+      },
+      "whatCollecting": {
+        "resource": "AUDIO_MASTER_STEMS (/stems/master/ybl-session-01.wav)",
+        "estimatedBytes": 2450000,
+        "sensitivity": "CRITICAL",
+        "targetAssetClass": "Frozen Ingress Vector [AUDIO_MASTER_STEMS]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Subject to California UCC-3 #U260019594130 lien reconciliation."
+  },
+  {
+    "id": "bot-1ee60091",
+    "name": "Autonomous Ingress Actor (AS15169)",
+    "corporateOwner": "Google LLC",
+    "primaryAsn": "AS15169",
+    "knownSubnets": [
+      "66.249.66.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d7010h2_3d7f569a"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-1EE60091-0223",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 3,
+    "totalPayloadBytesIngested": 7350000,
+    "totalSvuMined": 534.9000000000001,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-06T07:12:47.190Z",
+    "lastSeen": "2026-12-06T07:12:53.079Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "66.249.66.12",
+        "asn": "AS15169 Google LLC",
+        "country": "US",
+        "city": "Perimeter Edge",
+        "user_agent": "Googlebot/2.1 (+http://www.google.com/bot.html)",
+        "ja4": "t13d9887h2_fed7ec1e",
+        "client_type": "Bot Hunter Vector Capture"
+      },
+      "what": {
+        "domain": "ybl250.online",
+        "path": "/stems/master/ybl-session-01.wav",
+        "method": "GET",
+        "intent": "AI_PRETRAINING_EXTRACTION",
+        "asset": "AUDIO_MASTER_STEMS",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "US",
+        "city": "Perimeter Edge",
+        "facility": "Google LLC Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "AS15169 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "AUDIO_MASTER_STEMS Security Vault (/stems/master/ybl-session-01.wav)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "ybl250.online"
+      },
+      "whatCollecting": {
+        "resource": "AUDIO_MASTER_STEMS (/stems/master/ybl-session-01.wav)",
+        "estimatedBytes": 2450000,
+        "sensitivity": "CRITICAL",
+        "targetAssetClass": "Frozen Ingress Vector [AUDIO_MASTER_STEMS]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-ad2d0904",
+    "name": "Autonomous Ingress Actor (AS0)",
+    "corporateOwner": "Canary Voucher Enumeration Bot",
+    "primaryAsn": "AS0",
+    "knownSubnets": [
+      "127.0.0.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d0908h2_voucher_enum_honeypot"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-AD2D0904-8AF9",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-08T08:56:36.358Z",
+    "lastSeen": "2026-12-08T08:56:36.358Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "127.0.0.1",
+        "asn": "AS0 Canary Voucher Enumeration Bot",
+        "country": "US",
+        "city": "Voucher Honeypot Gate",
+        "user_agent": "VoucherEnumScraper/1.0",
+        "ja4": "t13d0908h2_voucher_enum_honeypot",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "localhost",
+        "path": "/api/vouchers/balance-check?probe=AXM--****-X8B2",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "US",
+        "city": "Voucher Honeypot Gate",
+        "facility": "Canary Voucher Enumeration Bot Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "AS0 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/api/vouchers/balance-check?probe=AXM--****-X8B2)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "localhost"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/api/vouchers/balance-check?probe=AXM--****-X8B2)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-87961b1c",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-480149882)",
+    "corporateOwner": "SOL M2M Program Burst (sol_sl..9882)",
+    "primaryAsn": "SOL-SLOT-480149882",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_74e4bf7e01f0"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-87961B1C-5701",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-11T09:21:18.065Z",
+    "lastSeen": "2026-12-11T09:21:18.065Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.165",
+        "asn": "SOL-SLOT-480149882 SOL M2M Program Burst (sol_sl..9882)",
+        "country": "M2M",
+        "city": "SOL Mainnet CPI Feed",
+        "user_agent": "M2M-ProgramCPIBot/1.0 (burst=1236; slot=480149882)",
+        "ja4": "t13d_sol_74e4bf7e01f0",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "digitalrealmsciences.online",
+        "path": "/m2m/sol-cpi/cpi_tps_1236?burst=1236",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Mainnet CPI Feed",
+        "facility": "SOL M2M Program Burst (sol_sl..9882) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-480149882 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-cpi/cpi_tps_1236?burst=1236)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "digitalrealmsciences.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-cpi/cpi_tps_1236?burst=1236)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-4a77585c",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26606962)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..6962)",
+    "primaryAsn": "ETH-BLK-26606962",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_9eeb66f13828"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-4A77585C-AA0C",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-11T12:26:44.423Z",
+    "lastSeen": "2026-12-11T12:26:44.423Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.157",
+        "asn": "ETH-BLK-26606962 ETH Multi-Hop Bot (eth_bl..6962)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.6 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=258; priority=0.6 gwei)",
+        "ja4": "t13d_eth_9eeb66f13828",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "drsdairfna.online",
+        "path": "/m2m/eth-hop/0x3444..0f05?burst=258",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.6 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..6962) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26606962 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0x3444..0f05?burst=258)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "drsdairfna.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0x3444..0f05?burst=258)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-1498dc1e",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26606969)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..6969)",
+    "primaryAsn": "ETH-BLK-26606969",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_6bff2b894c1c"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-1498DC1E-9F79",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-11T12:28:03.305Z",
+    "lastSeen": "2026-12-11T12:28:03.305Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.145",
+        "asn": "ETH-BLK-26606969 ETH Multi-Hop Bot (eth_bl..6969)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.5404 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=305; priority=0.5404 gwei)",
+        "ja4": "t13d_eth_6bff2b894c1c",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "yourbestlife250.com",
+        "path": "/m2m/eth-hop/0x141a..307e?burst=305",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.5404 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..6969) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26606969 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0x141a..307e?burst=305)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "yourbestlife250.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0x141a..307e?burst=305)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-9e3e19df",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26616574)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..6574)",
+    "primaryAsn": "ETH-BLK-26616574",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_e618b267a0f4"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-9E3E19DF-C13D",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-12T20:33:40.605Z",
+    "lastSeen": "2026-12-12T20:33:40.605Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.242",
+        "asn": "ETH-BLK-26616574 ETH Multi-Hop Bot (eth_bl..6574)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.15 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=84; priority=0.15 gwei)",
+        "ja4": "t13d_eth_e618b267a0f4",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "ybl250.online",
+        "path": "/m2m/eth-hop/0xe63f..0ab2?burst=84",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.15 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..6574) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26616574 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0xe63f..0ab2?burst=84)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "ybl250.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0xe63f..0ab2?burst=84)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-207b383b",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-480741375)",
+    "corporateOwner": "SOL Multi-Hop Bot (Slot480741375)",
+    "primaryAsn": "SOL-SLOT-480741375",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_89eba83a3016"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-207B383B-12DB",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-12T20:35:10.582Z",
+    "lastSeen": "2026-12-12T20:35:10.582Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.229",
+        "asn": "SOL-SLOT-480741375 SOL Multi-Hop Bot (Slot480741375)",
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=2099; priority=1,000 microLamports/CU)",
+        "ja4": "t13d_sol_89eba83a3016",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "yourbestlife250.com",
+        "path": "/m2m/sol-hop/CpiTps2099?burst=2099",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "facility": "SOL Multi-Hop Bot (Slot480741375) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-480741375 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/CpiTps2099?burst=2099)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "yourbestlife250.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/CpiTps2099?burst=2099)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-b24d733f",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26616589)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..6589)",
+    "primaryAsn": "ETH-BLK-26616589",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_d543f85917a4"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-B24D733F-E712",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-12T20:36:40.606Z",
+    "lastSeen": "2026-12-12T20:36:40.606Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.177",
+        "asn": "ETH-BLK-26616589 ETH Multi-Hop Bot (eth_bl..6589)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.1675 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=130; priority=0.1675 gwei)",
+        "ja4": "t13d_eth_d543f85917a4",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "drsdairfna.online",
+        "path": "/m2m/eth-hop/0x1b05..744c?burst=130",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.1675 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..6589) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26616589 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0x1b05..744c?burst=130)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "drsdairfna.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0x1b05..744c?burst=130)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-2e39ef93",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26616611)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..6611)",
+    "primaryAsn": "ETH-BLK-26616611",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_6b9f687148fd"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-2E39EF93-1BCD",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-12T20:41:10.819Z",
+    "lastSeen": "2026-12-12T20:41:10.819Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.56",
+        "asn": "ETH-BLK-26616611 ETH Multi-Hop Bot (eth_bl..6611)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.6 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=173; priority=0.6 gwei)",
+        "ja4": "t13d_eth_6b9f687148fd",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "yourbestlife250.com",
+        "path": "/m2m/eth-hop/0xe1ef..8b21?burst=173",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.6 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..6611) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26616611 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0xe1ef..8b21?burst=173)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "yourbestlife250.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0xe1ef..8b21?burst=173)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-de99d955",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26617713)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..7713)",
+    "primaryAsn": "ETH-BLK-26617713",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_226ff5cb210b"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-DE99D955-93F3",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-13T00:22:06.871Z",
+    "lastSeen": "2026-12-13T00:22:06.871Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.129",
+        "asn": "ETH-BLK-26617713 ETH Multi-Hop Bot (eth_bl..7713)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.2 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=157; priority=0.2 gwei)",
+        "ja4": "t13d_eth_226ff5cb210b",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "federalnationalassets.com",
+        "path": "/m2m/eth-hop/0x94d3..a7a9?burst=157",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.2 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..7713) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26617713 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0x94d3..a7a9?burst=157)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "federalnationalassets.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0x94d3..a7a9?burst=157)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-d5502201",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-480804566)",
+    "corporateOwner": "SOL Multi-Hop Bot (Slot480804566)",
+    "primaryAsn": "SOL-SLOT-480804566",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_f7ab989fd267"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-D5502201-7C8D",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-13T00:22:06.875Z",
+    "lastSeen": "2026-12-13T00:22:06.875Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.234",
+        "asn": "SOL-SLOT-480804566 SOL Multi-Hop Bot (Slot480804566)",
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=1862; priority=1,000 microLamports/CU)",
+        "ja4": "t13d_sol_f7ab989fd267",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "yourbestlife250.com",
+        "path": "/m2m/sol-hop/CpiTps1862?burst=1862",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "facility": "SOL Multi-Hop Bot (Slot480804566) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-480804566 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/CpiTps1862?burst=1862)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "yourbestlife250.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/CpiTps1862?burst=1862)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-4f985639",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26617720)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..7720)",
+    "primaryAsn": "ETH-BLK-26617720",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_a440d1517d38"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-4F985639-BF77",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-13T00:23:36.609Z",
+    "lastSeen": "2026-12-13T00:23:36.609Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.162",
+        "asn": "ETH-BLK-26617720 ETH Multi-Hop Bot (eth_bl..7720)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.3 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=179; priority=0.3 gwei)",
+        "ja4": "t13d_eth_a440d1517d38",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "federalnationalassets.com",
+        "path": "/m2m/eth-hop/0xcd8c..e1e3?burst=179",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.3 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..7720) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26617720 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0xcd8c..e1e3?burst=179)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "federalnationalassets.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0xcd8c..e1e3?burst=179)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-9d0b2401",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26617735)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..7735)",
+    "primaryAsn": "ETH-BLK-26617735",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_db30283384c1"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-9D0B2401-6A82",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-13T00:26:36.632Z",
+    "lastSeen": "2026-12-13T00:26:36.632Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.139",
+        "asn": "ETH-BLK-26617735 ETH Multi-Hop Bot (eth_bl..7735)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.15 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=264; priority=0.15 gwei)",
+        "ja4": "t13d_eth_db30283384c1",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "federalnationalassets.com",
+        "path": "/m2m/eth-hop/0x0d1b..5256?burst=264",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.15 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..7735) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26617735 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0x0d1b..5256?burst=264)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "federalnationalassets.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0x0d1b..5256?burst=264)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-50a0be78",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-480805961)",
+    "corporateOwner": "SOL Multi-Hop Bot (Slot480805961)",
+    "primaryAsn": "SOL-SLOT-480805961",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_3a0467a7f597"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-50A0BE78-F61A",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-13T00:26:36.634Z",
+    "lastSeen": "2026-12-13T00:26:36.634Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.142",
+        "asn": "SOL-SLOT-480805961 SOL Multi-Hop Bot (Slot480805961)",
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=1781; priority=1,000 microLamports/CU)",
+        "ja4": "t13d_sol_3a0467a7f597",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "drsdairfna.online",
+        "path": "/m2m/sol-hop/CpiTps1781?burst=1781",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "facility": "SOL Multi-Hop Bot (Slot480805961) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-480805961 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/CpiTps1781?burst=1781)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "drsdairfna.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/CpiTps1781?burst=1781)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-842cf972",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26617754)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..7754)",
+    "primaryAsn": "ETH-BLK-26617754",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_ac5ebc3533c7"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-842CF972-8F38",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-13T00:30:19.664Z",
+    "lastSeen": "2026-12-13T00:30:19.664Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.99",
+        "asn": "ETH-BLK-26617754 ETH Multi-Hop Bot (eth_bl..7754)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 1.5 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=1253; priority=1.5 gwei)",
+        "ja4": "t13d_eth_ac5ebc3533c7",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "yourbestlife250.com",
+        "path": "/m2m/eth-hop/0xbdc3..afee?burst=1253",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 1.5 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..7754) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26617754 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0xbdc3..afee?burst=1253)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "yourbestlife250.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0xbdc3..afee?burst=1253)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-0691885f",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-482075601)",
+    "corporateOwner": "SOL Multi-Hop Bot (Slot482075601)",
+    "primaryAsn": "SOL-SLOT-482075601",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_b63f2a0bae15"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-0691885F-4316",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-16T04:39:55.268Z",
+    "lastSeen": "2026-12-16T04:39:55.268Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.33",
+        "asn": "SOL-SLOT-482075601 SOL Multi-Hop Bot (Slot482075601)",
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=1273; priority=1,000 microLamports/CU)",
+        "ja4": "t13d_sol_b63f2a0bae15",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "yourbestlife250.com",
+        "path": "/m2m/sol-hop/CpiTps1273?burst=1273",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "facility": "SOL Multi-Hop Bot (Slot482075601) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-482075601 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/CpiTps1273?burst=1273)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "yourbestlife250.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/CpiTps1273?burst=1273)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-084f72a4",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-482076434)",
+    "corporateOwner": "SOL Multi-Hop Bot (Slot482076434)",
+    "primaryAsn": "SOL-SLOT-482076434",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_f1231f0b424a"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-084F72A4-D981",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-16T04:42:55.264Z",
+    "lastSeen": "2026-12-16T04:42:55.264Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.214",
+        "asn": "SOL-SLOT-482076434 SOL Multi-Hop Bot (Slot482076434)",
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=1825; priority=1,000 microLamports/CU)",
+        "ja4": "t13d_sol_f1231f0b424a",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "digitalrealmsciences.online",
+        "path": "/m2m/sol-hop/CpiTps1825?burst=1825",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "facility": "SOL Multi-Hop Bot (Slot482076434) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-482076434 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/CpiTps1825?burst=1825)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "digitalrealmsciences.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/CpiTps1825?burst=1825)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-50efb8ac",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26640578)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..0578)",
+    "primaryAsn": "ETH-BLK-26640578",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_c015f9f1e1db"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-50EFB8AC-93E2",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-16T04:45:55.268Z",
+    "lastSeen": "2026-12-16T04:45:55.268Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.86",
+        "asn": "ETH-BLK-26640578 ETH Multi-Hop Bot (eth_bl..0578)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.05 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=58; priority=0.05 gwei)",
+        "ja4": "t13d_eth_c015f9f1e1db",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "yourbestlife250.com",
+        "path": "/m2m/eth-hop/0xe257..5bb3?burst=58",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.05 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..0578) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26640578 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0xe257..5bb3?burst=58)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "yourbestlife250.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0xe257..5bb3?burst=58)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-a7be8b5c",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-482077277)",
+    "corporateOwner": "SOL Multi-Hop Bot (Slot482077277)",
+    "primaryAsn": "SOL-SLOT-482077277",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_e53193bca9b3"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-A7BE8B5C-7C93",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-16T04:45:55.272Z",
+    "lastSeen": "2026-12-16T04:45:55.272Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.218",
+        "asn": "SOL-SLOT-482077277 SOL Multi-Hop Bot (Slot482077277)",
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=1268; priority=1,000 microLamports/CU)",
+        "ja4": "t13d_sol_e53193bca9b3",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "federalnationalassets.com",
+        "path": "/m2m/sol-hop/CpiTps1268?burst=1268",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "facility": "SOL Multi-Hop Bot (Slot482077277) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-482077277 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/CpiTps1268?burst=1268)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "federalnationalassets.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/CpiTps1268?burst=1268)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-ce978af0",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26640586)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..0586)",
+    "primaryAsn": "ETH-BLK-26640586",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_5d0cf53b774a"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-CE978AF0-293D",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-16T04:47:25.257Z",
+    "lastSeen": "2026-12-16T04:47:25.257Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.200",
+        "asn": "ETH-BLK-26640586 ETH Multi-Hop Bot (eth_bl..0586)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.1 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=52; priority=0.1 gwei)",
+        "ja4": "t13d_eth_5d0cf53b774a",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "drsdairfna.online",
+        "path": "/m2m/eth-hop/0x9d8f..0411?burst=52",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.1 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..0586) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26640586 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0x9d8f..0411?burst=52)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "drsdairfna.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0x9d8f..0411?burst=52)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-b861cead",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-482077555)",
+    "corporateOwner": "SOL Multi-Hop Bot (Slot482077555)",
+    "primaryAsn": "SOL-SLOT-482077555",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_11e0c424d180"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-B861CEAD-AC8C",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-16T04:47:25.262Z",
+    "lastSeen": "2026-12-16T04:47:25.262Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.125",
+        "asn": "SOL-SLOT-482077555 SOL Multi-Hop Bot (Slot482077555)",
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=1388; priority=1,000 microLamports/CU)",
+        "ja4": "t13d_sol_11e0c424d180",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "yourbestlife250.com",
+        "path": "/m2m/sol-hop/CpiTps1388?burst=1388",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "facility": "SOL Multi-Hop Bot (Slot482077555) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-482077555 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/CpiTps1388?burst=1388)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "yourbestlife250.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/CpiTps1388?burst=1388)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-18dc7f1c",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-482078388)",
+    "corporateOwner": "SOL Multi-Hop Bot (Slot482078388)",
+    "primaryAsn": "SOL-SLOT-482078388",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_cb8f29253dd5"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-18DC7F1C-BD89",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-16T04:50:25.252Z",
+    "lastSeen": "2026-12-16T04:50:25.252Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.209",
+        "asn": "SOL-SLOT-482078388 SOL Multi-Hop Bot (Slot482078388)",
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=1046; priority=1,000 microLamports/CU)",
+        "ja4": "t13d_sol_cb8f29253dd5",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "drsdairfna.online",
+        "path": "/m2m/sol-hop/CpiTps1046?burst=1046",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "facility": "SOL Multi-Hop Bot (Slot482078388) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-482078388 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/CpiTps1046?burst=1046)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "drsdairfna.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/CpiTps1046?burst=1046)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-01ecd6fc",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-482078942)",
+    "corporateOwner": "SOL Multi-Hop Bot (Slot482078942)",
+    "primaryAsn": "SOL-SLOT-482078942",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_9576b7831914"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-01ECD6FC-4413",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-16T04:51:55.273Z",
+    "lastSeen": "2026-12-16T04:51:55.273Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.131",
+        "asn": "SOL-SLOT-482078942 SOL Multi-Hop Bot (Slot482078942)",
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=1403; priority=1,000 microLamports/CU)",
+        "ja4": "t13d_sol_9576b7831914",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "federalnationalassets.com",
+        "path": "/m2m/sol-hop/CpiTps1403?burst=1403",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "facility": "SOL Multi-Hop Bot (Slot482078942) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-482078942 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/CpiTps1403?burst=1403)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "federalnationalassets.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/CpiTps1403?burst=1403)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-43b34627",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26640616)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..0616)",
+    "primaryAsn": "ETH-BLK-26640616",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_9916481040ee"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-43B34627-2ECB",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-16T04:53:25.256Z",
+    "lastSeen": "2026-12-16T04:53:25.256Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.184",
+        "asn": "ETH-BLK-26640616 ETH Multi-Hop Bot (eth_bl..0616)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.12 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=177; priority=0.12 gwei)",
+        "ja4": "t13d_eth_9916481040ee",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "drsdairfna.online",
+        "path": "/m2m/eth-hop/0xbe28..2ff3?burst=177",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.12 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..0616) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26640616 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0xbe28..2ff3?burst=177)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "drsdairfna.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0xbe28..2ff3?burst=177)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-b20562fa",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-482079767)",
+    "corporateOwner": "SOL Multi-Hop Bot (Slot482079767)",
+    "primaryAsn": "SOL-SLOT-482079767",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_74991cba9f94"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-B20562FA-FB74",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-16T04:54:55.258Z",
+    "lastSeen": "2026-12-16T04:54:55.258Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.200",
+        "asn": "SOL-SLOT-482079767 SOL Multi-Hop Bot (Slot482079767)",
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=1682; priority=1,000 microLamports/CU)",
+        "ja4": "t13d_sol_74991cba9f94",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "digitalrealmsciences.online",
+        "path": "/m2m/sol-hop/CpiTps1682?burst=1682",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Priority 1,000 microLamports/CU",
+        "facility": "SOL Multi-Hop Bot (Slot482079767) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-482079767 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/CpiTps1682?burst=1682)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "digitalrealmsciences.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/CpiTps1682?burst=1682)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-03bbc181",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26640649)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..0649)",
+    "primaryAsn": "ETH-BLK-26640649",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_f6e814d1e7bc"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-03BBC181-A348",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-16T05:00:14.167Z",
+    "lastSeen": "2026-12-16T05:00:14.167Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.86",
+        "asn": "ETH-BLK-26640649 ETH Multi-Hop Bot (eth_bl..0649)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.0625 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=245; priority=0.0625 gwei)",
+        "ja4": "t13d_eth_f6e814d1e7bc",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "digitalrealmsciences.online",
+        "path": "/m2m/eth-hop/0x3807..9b8e?burst=245",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.0625 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..0649) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26640649 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0x3807..9b8e?burst=245)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "digitalrealmsciences.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0x3807..9b8e?burst=245)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-0d212be6",
+    "name": "Autonomous Ingress Actor (AS4837)",
+    "corporateOwner": "China Unicom Hebei province network",
+    "primaryAsn": "AS4837",
+    "knownSubnets": [
+      "110.249.202.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d1516h2_bd_shared_stack_v3"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-0D212BE6-B65E",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 2450000,
+    "totalSvuMined": 194.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-16T05:02:17.899Z",
+    "lastSeen": "2026-12-16T05:02:17.899Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "110.249.202.99",
+        "asn": "AS4837 China Unicom Hebei province network",
+        "country": "CN",
+        "city": "Edge Ingress",
+        "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36",
+        "ja4": "t13d1516h2_bd_shared_stack_v3",
+        "client_type": "Verified Interactive Browser"
+      },
+      "what": {
+        "domain": "localhost",
+        "path": "/stems/master/ybl-session-01.wav",
+        "method": "GET",
+        "intent": "AI_PRETRAINING_EXTRACTION",
+        "asset": "AUDIO_MASTER_STEMS",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "CN",
+        "city": "Edge Ingress",
+        "facility": "China Unicom Hebei province network Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "AS4837 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "AUDIO_MASTER_STEMS Security Vault (/stems/master/ybl-session-01.wav)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "localhost"
+      },
+      "whatCollecting": {
+        "resource": "AUDIO_MASTER_STEMS (/stems/master/ybl-session-01.wav)",
+        "estimatedBytes": 2450000,
+        "sensitivity": "CRITICAL",
+        "targetAssetClass": "Frozen Ingress Vector [AUDIO_MASTER_STEMS]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "scrapy-stealth",
+    "name": "Python Scrapy Stealth Recon",
+    "corporateOwner": "Rogue Datacenter Actor",
+    "primaryAsn": "AS14061",
+    "knownSubnets": [
+      "159.65.10.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d1516h2_8da67007ff03_0123456789ab"
+    ],
+    "tokenId": "TOKEN-BOT-SCRAPY-STEAL-907B",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 2,
+    "totalPayloadBytesIngested": 2501200,
+    "totalSvuMined": 339.4,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-16T05:02:17.963Z",
+    "lastSeen": "2026-12-20T17:09:02.472Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "159.203.10.25",
+        "asn": "AS14061 DigitalOcean, LLC",
+        "country": "CA",
+        "city": "Edge Ingress",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/128.0.0.0 Safari/537.36",
+        "ja4": "t13d1516h2_8da67007ff03_browser001",
+        "client_type": "Verified Interactive Browser"
+      },
+      "what": {
+        "domain": "localhost",
+        "path": "/assets/aistudio/3D_logo_for_Axiom_Cyber_20261026232952_7dfd36b1.jpg",
+        "method": "GET",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 200
+      },
+      "whereFrom": {
+        "country": "SG",
+        "city": "Edge Ingress",
+        "facility": "DigitalOcean, LLC Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "AS14061 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/assets/aistudio/3D_logo_for_Axiom_Cyber_20261026232952_7dfd36b1.jpg)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "localhost"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/assets/aistudio/3D_logo_for_Axiom_Cyber_20261026232952_7dfd36b1.jpg)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-a82bc044",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26666118)",
+    "corporateOwner": "ETH Multi-Hop Bot (eth_bl..6118)",
+    "primaryAsn": "ETH-BLK-26666118",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_b3bdc3a345a5"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-A82BC044-1FA9",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-19T18:10:57.550Z",
+    "lastSeen": "2026-12-19T18:10:57.550Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.86",
+        "asn": "ETH-BLK-26666118 ETH Multi-Hop Bot (eth_bl..6118)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.1 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=41; priority=0.1 gwei)",
+        "ja4": "t13d_eth_b3bdc3a345a5",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "federalnationalassets.com",
+        "path": "/m2m/eth-hop/0x4ae5..c7b8?burst=41",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.1 gwei",
+        "facility": "ETH Multi-Hop Bot (eth_bl..6118) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26666118 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0x4ae5..c7b8?burst=41)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "federalnationalassets.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0x4ae5..c7b8?burst=41)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-0e21a247",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26665876)",
+    "corporateOwner": "ETH Multi-Hop Bot (0xc0ff..9671)",
+    "primaryAsn": "ETH-BLK-26665876",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_e1c2db8d9253"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-0E21A247-2D97",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-19T18:18:05.790Z",
+    "lastSeen": "2026-12-19T18:18:05.790Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.246",
+        "asn": "ETH-BLK-26665876 ETH Multi-Hop Bot (0xc0ff..9671)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.0 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=15948; priority=0.0 gwei)",
+        "ja4": "t13d_eth_e1c2db8d9253",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "ybl250.online",
+        "path": "/m2m/eth-hop/0x4375..aaab?burst=15948",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.0 gwei",
+        "facility": "ETH Multi-Hop Bot (0xc0ff..9671) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26665876 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0x4375..aaab?burst=15948)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "ybl250.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0x4375..aaab?burst=15948)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-2185170c",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26665876)",
+    "corporateOwner": "ETH Multi-Hop Bot (0xc0ff..9671)",
+    "primaryAsn": "ETH-BLK-26665876",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_ea15717f4917"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-2185170C-909B",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-19T18:19:10.843Z",
+    "lastSeen": "2026-12-19T18:19:10.843Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.105",
+        "asn": "ETH-BLK-26665876 ETH Multi-Hop Bot (0xc0ff..9671)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.0 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=23020; priority=0.0 gwei)",
+        "ja4": "t13d_eth_ea15717f4917",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "federalnationalassets.com",
+        "path": "/m2m/eth-hop/0x297d..188a?burst=23020",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.0 gwei",
+        "facility": "ETH Multi-Hop Bot (0xc0ff..9671) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26665876 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0x297d..188a?burst=23020)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "federalnationalassets.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0x297d..188a?burst=23020)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-d5f03eb1",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26666159)",
+    "corporateOwner": "ETH Multi-Hop Bot (0x5565..52d6)",
+    "primaryAsn": "ETH-BLK-26666159",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_1102ab288d7e"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-D5F03EB1-5610",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-19T18:19:10.846Z",
+    "lastSeen": "2026-12-19T18:19:10.847Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.147",
+        "asn": "ETH-BLK-26666159 ETH Multi-Hop Bot (0x5565..52d6)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.001 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=16831; priority=0.001 gwei)",
+        "ja4": "t13d_eth_1102ab288d7e",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "yourbestlife250.com",
+        "path": "/m2m/eth-hop/0xf9a5..9404?burst=16831",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.001 gwei",
+        "facility": "ETH Multi-Hop Bot (0x5565..52d6) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26666159 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0xf9a5..9404?burst=16831)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "yourbestlife250.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0xf9a5..9404?burst=16831)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-e9c58916",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-483499214)",
+    "corporateOwner": "SOL Multi-Hop Bot (spltoken)",
+    "primaryAsn": "SOL-SLOT-483499214",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_2d6f510c10a0"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-E9C58916-14FC",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-19T18:19:10.852Z",
+    "lastSeen": "2026-12-19T18:19:10.852Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.37",
+        "asn": "SOL-SLOT-483499214 SOL Multi-Hop Bot (spltoken)",
+        "country": "M2M",
+        "city": "SOL Priority 2.496005 SOL peak",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=3274604; priority=2.496005 SOL peak)",
+        "ja4": "t13d_sol_2d6f510c10a0",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "ybl250.online",
+        "path": "/m2m/sol-hop/Tokenk..Q5DA?burst=3274604",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Priority 2.496005 SOL peak",
+        "facility": "SOL Multi-Hop Bot (spltoken) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-483499214 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/Tokenk..Q5DA?burst=3274604)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "ybl250.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/Tokenk..Q5DA?burst=3274604)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-ca04c805",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26672972)",
+    "corporateOwner": "ETH Multi-Hop Bot (0x1584..c7dd)",
+    "primaryAsn": "ETH-BLK-26672972",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_dba79587233e"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-CA04C805-8F5D",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-20T17:06:11.943Z",
+    "lastSeen": "2026-12-20T17:06:11.943Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.165",
+        "asn": "ETH-BLK-26672972 ETH Multi-Hop Bot (0x1584..c7dd)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.001 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=14490; priority=0.001 gwei)",
+        "ja4": "t13d_eth_dba79587233e",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "federalnationalassets.com",
+        "path": "/m2m/eth-hop/0xd40f..1cfd?burst=14490",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.001 gwei",
+        "facility": "ETH Multi-Hop Bot (0x1584..c7dd) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26672972 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0xd40f..1cfd?burst=14490)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "federalnationalassets.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0xd40f..1cfd?burst=14490)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-f931c269",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-483878395)",
+    "corporateOwner": "SOL Multi-Hop Bot (splass..ount)",
+    "primaryAsn": "SOL-SLOT-483878395",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_c2d38ab12af4"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-F931C269-61DB",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-20T17:06:11.951Z",
+    "lastSeen": "2026-12-20T17:06:11.951Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.12",
+        "asn": "SOL-SLOT-483878395 SOL Multi-Hop Bot (splass..ount)",
+        "country": "M2M",
+        "city": "SOL Priority 0.750005 SOL peak",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=5401522; priority=0.750005 SOL peak)",
+        "ja4": "t13d_sol_c2d38ab12af4",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "federalnationalassets.com",
+        "path": "/m2m/sol-hop/AToken..8knL?burst=5401522",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Priority 0.750005 SOL peak",
+        "facility": "SOL Multi-Hop Bot (splass..ount) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-483878395 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/AToken..8knL?burst=5401522)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "federalnationalassets.com"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/AToken..8knL?burst=5401522)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-a50920b5",
+    "name": "Autonomous Ingress Actor (ETH-BLK-26672979)",
+    "corporateOwner": "ETH Multi-Hop Bot (0x1584..c7dd)",
+    "primaryAsn": "ETH-BLK-26672979",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_eth_f1cdf1040bb8"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-A50920B5-8F54",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-20T17:07:41.662Z",
+    "lastSeen": "2026-12-20T17:07:41.662Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.15",
+        "asn": "ETH-BLK-26672979 ETH Multi-Hop Bot (0x1584..c7dd)",
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.001 gwei",
+        "user_agent": "M2M-EVMHopAgent/1.0 (burst=14533; priority=0.001 gwei)",
+        "ja4": "t13d_eth_f1cdf1040bb8",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "digitalrealmsciences.online",
+        "path": "/m2m/eth-hop/0xd40f..1cfd?burst=14533",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "ETH Gas Bid 0.001 gwei",
+        "facility": "ETH Multi-Hop Bot (0x1584..c7dd) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "ETH-BLK-26672979 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/eth-hop/0xd40f..1cfd?burst=14533)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "digitalrealmsciences.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/eth-hop/0xd40f..1cfd?burst=14533)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  },
+  {
+    "id": "bot-c6f6189a",
+    "name": "Autonomous Ingress Actor (SOL-SLOT-483878815)",
+    "corporateOwner": "SOL Multi-Hop Bot (splass..ount)",
+    "primaryAsn": "SOL-SLOT-483878815",
+    "knownSubnets": [
+      "203.0.113.0/24"
+    ],
+    "knownJa4Fingerprints": [
+      "t13d_sol_dcb681619ec0"
+    ],
+    "tokenId": "TOKEN-BOT-BOT-C6F6189A-C1EF",
+    "status": "NEW_REGISTRATION",
+    "totalHits": 1,
+    "totalPayloadBytesIngested": 51200,
+    "totalSvuMined": 76.8,
+    "totalCompoundingDebtUsd": 0,
+    "firstSeen": "2026-12-20T17:07:41.671Z",
+    "lastSeen": "2026-12-20T17:07:41.671Z",
+    "targetedAssets": {
+      "audioStemsPct": 20,
+      "thesisGeometryPct": 20,
+      "evidenceDossierPct": 20,
+      "telemetryPct": 20,
+      "credentialsPct": 20
+    },
+    "recentTelemetry": {
+      "who": {
+        "ip": "203.0.113.242",
+        "asn": "SOL-SLOT-483878815 SOL Multi-Hop Bot (splass..ount)",
+        "country": "M2M",
+        "city": "SOL Priority 0.750005 SOL peak",
+        "user_agent": "M2M-SolanaHopAgent/1.0 (burst=5399659; priority=0.750005 SOL peak)",
+        "ja4": "t13d_sol_dcb681619ec0",
+        "client_type": "Automated Datacenter Node"
+      },
+      "what": {
+        "domain": "ybl250.online",
+        "path": "/m2m/sol-hop/AToken..8knL?burst=5399659",
+        "method": "POST",
+        "intent": "METADATA_HARVESTING",
+        "asset": "GENERAL_INDEX",
+        "httpStatus": 402
+      },
+      "whereFrom": {
+        "country": "M2M",
+        "city": "SOL Priority 0.750005 SOL peak",
+        "facility": "SOL Multi-Hop Bot (splass..ount) Ingress Node",
+        "coordinates": [
+          37.7749,
+          -122.4194
+        ],
+        "bgpAsnPath": "SOL-SLOT-483878815 -> Border Gateway -> Edge"
+      },
+      "whereGoing": {
+        "destinationVault": "GENERAL_INDEX Security Vault (/m2m/sol-hop/AToken..8knL?burst=5399659)",
+        "protocol": "HTTP/2 TLS 1.3 Vector Token Gate",
+        "targetDomain": "ybl250.online"
+      },
+      "whatCollecting": {
+        "resource": "GENERAL_INDEX (/m2m/sol-hop/AToken..8knL?burst=5399659)",
+        "estimatedBytes": 51200,
+        "sensitivity": "HIGH",
+        "targetAssetClass": "Frozen Ingress Vector [GENERAL_INDEX]"
+      }
+    },
+    "statutoryTariffPerHitUsd": 0,
+    "enforcementNotes": "Auto-enrolled scraper from incoming network intercept."
+  }
+]
